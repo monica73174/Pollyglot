@@ -1,0 +1,81 @@
+body{
+    margin:0;
+   
+}
+
+header{
+    background-image: url("./assets/worldmap.png");
+    background-size: cover;
+    width: 390px;
+    height: 213px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.header-img{
+    width:94.88px;
+}
+h1{
+    font-family: "Big Shoulders", sans-serif;
+    font-size: 43.42px;
+    color:#32CD32;
+    font-weight: 900;
+    margin:0;
+}
+h2{
+    font-family: "Poppins", sans-serif;
+    font-size: 20px;
+    color: #035A9D;
+}
+
+.subtitle{
+     font-family: "Poppins", sans-serif;
+     font-size: 12.21px;
+     font-weight: 700;
+     color: white;
+     margin:0;
+}
+main{
+    width:390px;
+    padding: 15px;
+     font-family: "Poppins" sans-serif;
+    font-weight: 800;
+    font-size: 20px;
+}
+.translator{
+    border: 3px solid black;
+    border-radius:5px;
+    width:362px;
+    height: 505px;
+    text-align: center;
+}
+
+.text-area{
+    width:317px;
+    height: 118px;
+    background-color: #EFF0F4;
+    border:none;
+    border-radius: 5px;;
+
+}
+
+    .radio-group {
+      display: flex;
+      flex-direction: column; /* Stack vertically */
+      gap: 10px; /* Space between radio buttons */
+      align-items: flex-start;
+      width: 317px;
+      margin:30px ;
+
+    }
+
+    button{
+        width:322px;
+        height: 50px;
+        font-family: 'Poppins', sans-serif;
+        font-size: 24px;
+        background-color: #035A9D;
+        color: white;
+       border-radius: 5px;
+    }
